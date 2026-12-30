@@ -21,7 +21,7 @@ I'm a software engineer, trainer, and speaker. I work on energy trading and risk
 
 ## How we build software
 
-I've used AI tools daily for two years. On my team of 25 developers, agents now write the code, using workflows I designed to automate our software delivery process. Pairing and systematic reviews are how we examine the changes together and decide what needs another pass.
+I've used AI tools daily for two years. On our large development team, agents now write the code, using workflows I designed to automate our software delivery process. Pairing and systematic reviews are how we examine the changes together and decide what needs another pass.
 
 Those workflows keep changing. Each month, the tools I try and the books and articles I read give me something to reconsider. One question I bring from that experience to my writing is what pairing looks like when an agent writes the implementation.
 
