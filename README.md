@@ -25,6 +25,15 @@ I've used AI tools daily for two years. On our large development team, agents no
 
 Those workflows keep changing. Each month, the tools I try and the books and articles I read give me something to reconsider. One question I bring from that experience to my writing is what pairing looks like when an agent writes the implementation.
 
+## Featured project · AI Worker MCP
+
+When should an AI agent ask for help? In AI Worker MCP, Codex handles a task directly or delegates a bounded question to a local model. Sending that question to the cloud requires my approval for the specific request. Codex checks the worker’s answer before using it.
+
+[![Intelligent Delegation workflow showing local inference, per-request cloud approval, and response verification](https://raw.githubusercontent.com/GiuseppeMP/public-assets/main/diagrams/intelligent-delegation.svg)](https://github.com/GiuseppeMP/public-assets/blob/main/diagrams/intelligent-delegation.svg)
+
+- [Hybrid AI Architecture](https://github.com/GiuseppeMP/public-assets/blob/main/diagrams/hybrid-ai-architecture.svg) shows how my Mac routes requests to a Linux GPU workstation or the cloud gateway.
+- [Multi-Agent Development Workflow](https://github.com/GiuseppeMP/public-assets/blob/main/diagrams/multi-agent-workflow.svg) shows how I organize implementation, independent review, and human approval around GitHub.
+
 ## Tools and technologies
 
 <p align="center">
